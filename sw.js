@@ -1,6 +1,6 @@
 // Service worker: l'app funziona offline dopo la prima apertura.
 // Quando pubblichi una nuova versione, cambia CACHE (es. v2) per forzare l'aggiornamento.
-const CACHE = "basket-scout-v48";
+const CACHE = "basket-scout-v49";
 const CORE = [
   "./",
   "./index.html",
