@@ -52,13 +52,15 @@ giocatori, avversari, convocati, tiri, statistiche, minuti, zona da 3 punti.
 - Chiudendo e riaprendo l'app ritrovi la partita com'era.
 - I dati restano **solo su quel dispositivo**: un altro tablet o un altro browser parte da zero.
 - Se cancelli i dati del sito dalle impostazioni del browser, i dati vanno persi.
-- Per iniziare una nuova partita: ingranaggio ⚙ → **Azzera dati partita**
-  (azzera tiri, statistiche e minuti; giocatori, avversari e convocati restano).
+- **Archivio partite:** con "Archivia partita" (sezione Punteggio) salvi la partita con tutti i dati. In ⚙ Impostazioni → Archivio partite le cerchi per stagione, categoria e avversario/data e le riapri con "Richiama". L'archivio è salvato sul dispositivo come il resto.
+- Per iniziare una nuova partita: pulsante verde **Nuova**, accanto a "Info partita".
+  Azzera tiri, statistiche, minuti, punteggio, avversario e data; giocatori, avversari
+  e convocati restano. Se la partita attuale non è archiviata, l'app chiede se salvarla prima.
 
 ## Aggiornare l'app
 
 Sostituisci `index.html` nel repository e fai commit. Per forzare l'aggiornamento sui dispositivi
-che hanno già l'app, cambia anche `CACHE` in `sw.js` (per esempio da `basket-scout-v6` a `basket-scout-v7`).
+che hanno già l'app, cambia anche `CACHE` in `sw.js` (per esempio da `basket-scout-v48` a `basket-scout-v49`).
 I dati salvati non vengono toccati.
 
 ## Provarla in locale
@@ -67,3 +69,6 @@ I dati salvati non vengono toccati.
 python3 -m http.server 8080
 ```
 poi apri `http://localhost:8080` (il service worker funziona anche su localhost).
+
+- Nella riga **Convocati** c'è il pulsante **Nascondi info / Mostra info**: nasconde Info partita e Punteggio
+  così la schermata mostra solo convocati, campo e statistiche, senza scorrere. La scelta viene ricordata.
