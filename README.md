@@ -60,7 +60,7 @@ giocatori, avversari, convocati, tiri, statistiche, minuti, zona da 3 punti.
 ## Aggiornare l'app
 
 Sostituisci `index.html` nel repository e fai commit. Per forzare l'aggiornamento sui dispositivi
-che hanno già l'app, cambia anche `CACHE` in `sw.js` (per esempio da `basket-scout-v49` a `basket-scout-v50`).
+che hanno già l'app, cambia anche `CACHE` in `sw.js` (per esempio da `basket-scout-v50` a `basket-scout-v51`).
 I dati salvati non vengono toccati.
 
 ## Provarla in locale
